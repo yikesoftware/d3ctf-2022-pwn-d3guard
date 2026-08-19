@@ -1,8 +1,12 @@
+
+
 # d3guard
 
 A harmless challenge for your D^3 tour.
 
 Exp: `cat /flag` (*^_^*).
+
+Exploit script: `python3 exp.py <remote-socat|remote-debug|remote-nodebug|local-socat|local-nodebug|local-debug>`
 
 > Hint: There is a little vulnerability that can complete information leak. This is very helpful for the progress of some teams.
 
